@@ -16,3 +16,4 @@ logs/*.log
 *.pub
 ssh_host_*_key
 ssh_host_*_key.pub
+logs/
