@@ -1,0 +1,18 @@
+# Python & virtual environment
+venv/
+__pycache__/
+*.py[cod]
+
+# SSH host keys (NEVER upload)
+ssh_host_key
+ssh_host_key.pub
+
+# Raw honeypot logs (contain test passwords/IPs)
+logs/*.jsonl
+logs/*.log
+
+# Extra SSH / server keys (NEVER upload)
+*.key
+*.pub
+ssh_host_*_key
+ssh_host_*_key.pub
